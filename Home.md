@@ -7,8 +7,11 @@ Tämän sovelluksen tarkoitus on arkistoida mediatiedostoja eri muodoissa ja esi
 Sovellus tukee tiedostomuotoja:
 * jpeg
 * png
+* gif
 * webp
 * webm
+
+Sovellus muuntaa tiedostot joko .webm tai .webp tiedostoksi.
 
 Tulevaisuudessa ehkä useampia formaatteja.
 
