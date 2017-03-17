@@ -1,3 +1,3 @@
 # Luokkakaavio
 
-![Luokkakaavio](luokkakaavio.svg)
+![Luokkakaavio](luokkakaavio.png)
