@@ -1,3 +1,1 @@
-# Luokkakaavio
-
 ![Luokkakaavio](luokkakaavio.png)
