@@ -10,4 +10,7 @@ Päivämäärä | Tunnit | Kuvaus
 19.3.2017 | 10| Poistettu has_image, Paperclip lisätty ja otettu käyttöön.
 21.3.2017 | 4 | Asennettu HAML -template engine ja muutettu näkymiä .html.haml -muotoon.
 22.3.2017 | 10 | Asennettu ActiveAdmin ja saatettu Paperclipillä kuvien lataus toimimaan.
-25.2.2017 | 11 | Aloitettu kuvien vertailun toteuttavaa ominaisuutta ja lisätty kuvaprosessori.
+25.3.2017 | 11 | Aloitettu kuvien vertailun toteuttavaa ominaisuutta ja lisätty kuvaprosessori.
+26.3.2017 | 7 | Paranneltu testejä ja luotu uusia samankaltaisuuden testaamiseksi.
+27.3.2017 | 10 | Tuskailtu paikallisten testien kanssa ja tutkittu feature testauksen toteuttamista.
+28.3.2017 | 9 | Ratkottu ongelmia TravisCI buildin kanssa.
