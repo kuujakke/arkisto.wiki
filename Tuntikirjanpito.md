@@ -14,3 +14,10 @@ Päivämäärä | Tunnit | Kuvaus
 26.3.2017 | 7 | Paranneltu testejä ja luotu uusia samankaltaisuuden testaamiseksi.
 27.3.2017 | 10 | Tuskailtu paikallisten testien kanssa ja tutkittu feature testauksen toteuttamista.
 28.3.2017 | 9 | Ratkottu ongelmia TravisCI buildin kanssa.
+29.3.2017 | 3 | CodeClimaten conffausta ja SimpleCov lähettämään raportti CodeClimateen.
+30.3.2017 | 4 | View -testin uudelleen kirjoitus ja näkymien testaamisen opiskelua.
+31.3.2017 | 2 | Korjattu testejä.
+1.4.2017 | 4 | Tutkittu etäisyysalgoritmeja samankaltaisuuden mittaamiseksi.
+2.4.2017 | 4 | Tutkittu etäisyysalgoritmien toteutusta tietokannassa ja päivitetty testejä.
+3.4.2017 | 4 | Luotu samankaltaisuutta ilmaiseva luokka.
+4.4.2017 | 6 | Toteutettu kuvien samankaltaisuutta ilmaisevat näkymät hallintapaneeliin.
