@@ -21,3 +21,4 @@ Päivämäärä | Tunnit | Kuvaus
 2.4.2017 | 4 | Tutkittu etäisyysalgoritmien toteutusta tietokannassa ja päivitetty testejä.
 3.4.2017 | 4 | Luotu samankaltaisuutta ilmaiseva luokka.
 4.4.2017 | 6 | Toteutettu kuvien samankaltaisuutta ilmaisevat näkymät hallintapaneeliin.
+5.4.2017 | 8 | Merge picture_similarity to master, CI palvelimen konffausta ja testien korjailua.
