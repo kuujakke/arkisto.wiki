@@ -11,11 +11,21 @@ Sovellus tukee tiedostomuotoja:
 * webp
 * webm
 
-Sovellus muuntaa tiedostot joko .webm tai .webp tiedostoksi.
+Tulevaisuudessa ehkä useampia formaatteja testattavaksi, 
+mutta toistaiseksi vain yllämainittuja testataan. Muut formaatit
+voivat toimia, mutta käyttäjän omalla vastuulla.
 
-Tulevaisuudessa ehkä useampia formaatteja.
+Sovellus muuntaa tiedostot joko .webm tai .webp tiedostoksi 
+ja tekee lisäksi 3 eri kokoista kuvaa.
+
+* Thumbnail, 75x75 pikseliä
+* Small, 250x250 pikseliä
+* Large, max. 1024x680 pikseliä, tai alkuperäinen kuva.
+* Original, max. 1920x1680 pikseliä, tai alkuperäinen kuva.
+
 
 ## Käyttäjät
+*Toiminnallisuutta ei vielä toteutettu!*
 
 Kirjautuneet käyttäjät voivat antaa kuville plus tai miinus pisteen. Käyttäjät voivat myös asettaa kuvalle aihetunnisteen, jonka avulla kuvia voidaan listata tietyn tunnisteen mukaan.
 
