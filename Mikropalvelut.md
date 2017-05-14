@@ -6,7 +6,7 @@ AWS EC2 pilvipalvelussa. Nodet käyttävät EBS (Elastic Block Storage) tallennu
 ja S3 (Simple Storage Service) tallennuspalvelua, kuvien ja Docker konttien tallentamiseen.
 Lisäksi tietokannat ja applikaatio persistoidaan S3 -tallennuspalveluun.
 
-## Applikaatio pino
+## Applikaatio Stack
 
 ![App-stack](app-stack.png)
 
