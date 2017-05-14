@@ -24,6 +24,8 @@ Nginx toimii sovelluksen Reverse-Proxyna ja jakaa sovelluksen staattisia resurss
 Tämän auttaa jakamaan sovelluksen kuormaa, koska Nginx soveltuu hyvin staattisen sisällön toimittamiseen.
 Kontin pohjakuva: [jwilder/nginx-proxy](https://github.com/jwilder/nginx-proxy)
 
+Sidekiq pohjautuu applikaatiokuvaan ja käynnistää sidekiq palvelun ylikirjoittamalla CMD komennon.
+
 Sovelluksesta avautuu portti vain alustan yhteiselle Loadbalancerille, 
 joka puolestaan on avoin internetille ja mahdollistaa sovelluksen käyttämisen ulkoverkosta käsin.
 
