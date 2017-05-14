@@ -1,6 +1,6 @@
 Sovellus arvio kuvien samankaltaisuutta käyttäen [pHash](http://phash.org/) kirjastoa
-sekä [Hamming](https://en.wikipedia.org/wiki/Hamming_distance)in 
-ja [Levenhstein](https://en.wikipedia.org/wiki/Levenshtein_distance)in etäisyysalgoritmeja.
+sekä [Hammingin](https://en.wikipedia.org/wiki/Hamming_distance) 
+ja [Levenhsteinin](https://en.wikipedia.org/wiki/Levenshtein_distance) etäisyysalgoritmeja.
 
 # pHash
 
