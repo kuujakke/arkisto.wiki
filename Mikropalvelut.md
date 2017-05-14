@@ -1,7 +1,8 @@
-Itse applikaation ympärillä on monia palveluita ja nämä palvelut on jaettu pinoihin.
+Itse applikaation ympärillä on monia palveluita ja nämä palvelut on jaettu kokonaisuuksiksi
+joita Kontenan tapauksessa kutsutaan Stackeiksi.
 
-Mikropalvelualustana on Kontena. Kontenan käyttämät noodit sijaitsevat 
-AWS EC2 pilvipalvelussa. Noodit käyttävät EBS (Elastic Block Storage) tallennustilaa yksinkertaisuuden vuoksi
+Mikropalvelualustana on Kontena. Kontenan käyttämät nodet sijaitsevat 
+AWS EC2 pilvipalvelussa. Nodet käyttävät EBS (Elastic Block Storage) tallennustilaa yksinkertaisuuden vuoksi
 ja S3 (Simple Storage Service) tallennuspalvelua, kuvien ja Docker konttien tallentamiseen.
 Lisäksi tietokannat ja applikaatio persistoidaan S3 -tallennuspalveluun.
 
@@ -9,7 +10,7 @@ Lisäksi tietokannat ja applikaatio persistoidaan S3 -tallennuspalveluun.
 
 ![App-stack](app-stack.png)
 
-Itse sovelluspino koostuu useista palveluista. 
+Itse sovellusstack koostuu useista palveluista. 
 Sovellus on rakennettu käyttäen [ruby:2.4-slim](https://hub.docker.com/_/ruby/) konttia pohjakuvana.
 
 Tietokannan pohjakuvana on [postgres:alpine](https://hub.docker.com/_/postgres/). 
@@ -29,12 +30,12 @@ Sidekiq pohjautuu applikaatiokuvaan ja käynnistää sidekiq palvelun ylikirjoit
 Sovelluksesta avautuu portti vain alustan yhteiselle Loadbalancerille, 
 joka puolestaan on avoin internetille ja mahdollistaa sovelluksen käyttämisen ulkoverkosta käsin.
 
-## Drone CI/CD pino
+## Drone CI/CD Stack
 
 ![Drone-stack](drone-stack.png)
 
 Sovellus käyttää Drone CI/CD palvelua. (Travis alkuvaiheessa).
-Tämä pino koostuu muutamasta eri komponentista.
+Tämä stack koostuu muutamasta eri komponentista.
 
 Palvelin on keskeisessä roolissa ja jakaa rakennus tehtävät agenteille.
 Pohjakuvana käytetään [drone:0.5](https://hub.docker.com/r/drone/drone/)
@@ -42,18 +43,18 @@ Pohjakuvana käytetään [drone:0.5](https://hub.docker.com/r/drone/drone/)
 Agentit tekevät varsinaisen rakennuksen ja niitä on varattu yhteensä 3 instanssia tähän tarkoitukseen.
 Pohjakuvana on sama [drone:0.5](https://hub.docker.com/r/drone/drone/) kun palvelimellakin.
 
-Lisäksi pinoon kuuluu [Drone-Wall](https://github.com/drone/drone-wall) komponentti.
+Lisäksi stackiin kuuluu [Drone-Wall](https://github.com/drone/drone-wall) komponentti.
 
 Rakennettava ja testattava koodi työnnetään järjestelmään [Kontena Git builder](https://github.com/kontena/kontena-git-builder)in avulla.
 Builder on saavutettavissa vain VPN yhteyden kautta.
-Builder on yhteydessä alustan Registry pinoon, johon se työntää rakennetut Docker kontit.
+Builder on yhteydessä alustan Registry stackiin, johon se työntää rakennetut Docker kontit.
 
 
-## Infrastruktuuri pinot
+## Infrastruktuuri Stackit
 
 ![Infrastructure-stacks](infra-stacks.png)
 
-Sovelluksen ja CI/CD:n taustapinoina toimii muutama tärkeä palvelu.
+Sovelluksen ja CI/CD:n taustalla toimii muutama tärkeä palvelu.
 
 Rekisteristö säilöö rakennetut Docker kontit Amazonin S3 volumelle, 
 josta alusta voi korvata vanhat kontit uusilla.
