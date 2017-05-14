@@ -1,5 +1,9 @@
-# Mikropalvelut
-Itse applikaation ympärillä on monia palveluita ja nämä palvelut olen jakanut pinoihin.
+Itse applikaation ympärillä on monia palveluita ja nämä palvelut on jaettu pinoihin.
+
+Mikropalvelualustana on Kontena. Kontenan käyttämät noodit sijaitsevat 
+AWS EC2 pilvipalvelussa. Noodit käyttävät EBS (Elastic Block Storage) tallennustilaa yksinkertaisuuden vuoksi
+ja S3 (Simple Storage Service) tallennuspalvelua, kuvien ja Docker konttien tallentamiseen.
+Lisäksi tietokannat ja applikaatio persistoidaan S3 -tallennuspalveluun.
 
 ## Applikaatio pino
 
