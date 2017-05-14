@@ -1,6 +1,6 @@
 # Sisäänkirjautuminen
 
-1. Aloita navigoimalla selaimellasi applikaation [demo](arkisto.herokuapp.com) sivulle.
+1. Aloita navigoimalla selaimellasi applikaation sivulle [arkisto.herokuapp.com](http://arkisto.herokuapp.com).
 2. Siirry kirjautumissivulle sivun oikeassa yläkulmassa olevalla 'Sign in' painikkeella.
 3. Täytä lomakkeen kentät sähköpostia `admin@example.com` ja salasanaa `password` käyttäen.
 4. Klikkaa 'Log in' painiketta kirjautuaksesi sisään.
