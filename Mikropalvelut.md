@@ -1,4 +1,4 @@
-Itse applikaation ympärillä on monia palveluita ja nämä palvelut on jaettu kokonaisuuksiksi
+Itse applikaation ympärillä on monia palveluita ja nämä palvelut on jaettu kokonaisuuksiksi,
 joita Kontenan tapauksessa kutsutaan Stackeiksi.
 
 Mikropalvelualustana on Kontena. Kontenan käyttämät nodet sijaitsevat 
@@ -14,7 +14,11 @@ Itse sovellusstack koostuu useista palveluista.
 Sovellus on rakennettu käyttäen [ruby:2.4-slim](https://hub.docker.com/_/ruby/) konttia pohjakuvana.
 
 Tietokannan pohjakuvana on [postgres:alpine](https://hub.docker.com/_/postgres/). 
-Tämä erittäin pienikokoinen kontti on loistava pohja kevyille Docker ratkaisuille. 
+Tämä erittäin pienikokoinen kontti on hyvä pohja kevyille Docker ratkaisuille. 
+Kontin koko on vain 37.7Mb ja se perustuu Alpine linuxiin. Pienempi kuva on nopeampi 
+siirtää palvelimille ja Docker rekisteristöön sekä, kun otetaan huomioon 
+tarpeettomien ohjelmien ja turhien käyttöjärjestelmän osien puute, parantunut tietoturva 
+hyökkäyspinta-alan ollessa pienempi.
 Pohjakuvan päälle asennetaan pg_similarity -laajennus, 
 joka mahdollistaa hammingin ja levenhsteinin etäisyyksien laskemisen tietokantamoottorilla.
 
